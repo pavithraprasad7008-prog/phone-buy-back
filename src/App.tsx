@@ -214,7 +214,7 @@ export default function App() {
               
               <div className="w-[120px] h-[120px] flex items-center justify-center select-none overflow-hidden transition-all duration-300 group-hover:scale-105">
                 <img
-                  src="/src/assets/images/uploaded_logo_1781597876108.jpg"
+                  src="/src/assets/images/logo.jpg"
                   alt="Phone Buy Back"
                   className="max-w-full max-h-full object-contain"
                   referrerPolicy="no-referrer"
