@@ -1,0 +1,6 @@
+{
+  "name": "Phone Buy Back",
+  "description": "A modern and highly secure device buyback platform to sell old smartphones, laptops, tablets, and MacBooks for instant cash with free doorstep pickup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
