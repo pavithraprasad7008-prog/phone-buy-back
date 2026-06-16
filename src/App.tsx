@@ -451,7 +451,7 @@ export default function App() {
             <div className="flex items-center gap-3">
               <div className="w-[120px] h-[120px] flex items-center justify-center select-none overflow-hidden bg-slate-900 border border-slate-800 p-1 rounded-lg text-white shadow-lg">
                 <img
-                  src="/src/assets/images/uploaded_logo_1781597876108.jpg"
+                  src="/src/assets/images/logo.jpg"
                   alt="Phone Buy Back"
                   className="max-w-full max-h-full object-contain"
                   referrerPolicy="no-referrer"
